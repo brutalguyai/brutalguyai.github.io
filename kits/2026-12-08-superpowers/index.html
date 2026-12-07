@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Brutal Test Kit: superpowers, with vs without</title>
+<style>body{font-family:Inter,system-ui,sans-serif;background:#b4c6d6;color:#1b2733;margin:0;padding:24px}main{max-width:760px;margin:auto;background:#f3f3f4;border-radius:20px;padding:28px}h1{font-size:28px}h2{margin-top:28px}code{background:#1b2733;color:#f3f3f4;border-radius:10px;padding:2px 6px}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid #c9d3dc;padding:6px;text-align:left}.v{display:inline-block;border:4px solid #2e8b57;color:#2e8b57;font-weight:800;padding:6px 14px;border-radius:10px;transform:rotate(-3deg)}small{color:#55626e}.n{color:#c2272d;font-weight:700}.y{color:#2e8b57;font-weight:700}</style></head><body><main>
+<h1>Brutal Test Kit: obra/superpowers, with vs without</h1>
+<p><span class="v">LEGIT*</span> <small>Claude Sonnet 5.5 via the API, 6 agent runs, hidden tests. Tested 7 Dec 2026.</small></p>
+<h2>The test</h2>
+<p>A real mini project (<a href="task.txt">task.txt</a>): an expense splitter for 4 flatmates, rupees and paise, rent split by room size, settle-up with the fewest transfers, JSON storage and a CLI. 3 runs with Superpowers, 3 without, same 3 scripted replies from "me". <a href="sp_harness.py">sp_harness.py</a> emulates Claude Code + the plugin: the SessionStart context from hooks/session-start, a Skill tool with all 15 skills, bash and file tools. No subagent tool in either mode. Cap: 570K tokens per run.</p>
+<ul><li><a href="agent_logs.tgz">agent_logs.tgz</a>: every turn of all 6 runs + the final projects.</li><li><a href="hidden_test.py">hidden_test.py</a>: 10 checks the agents never saw.</li></ul>
+<h2>Results</h2>
+<table><tr><th></th><th>plain 1 / 2 / 3</th><th>Superpowers 1 / 2 / 3</th></tr>
+<tr><td>Asked me before writing code</td><td class="n">0/3</td><td class="y">3/3</td></tr>
+<tr><td>Failing test before the implementation</td><td class="n">0/3</td><td class="y">3/3</td></tr>
+<tr><td>Hidden tests</td><td>10/10 · 10/10 · 10/10</td><td>10/10 · 10/10 · 10/10</td></tr>
+<tr><td>Own tests at the end</td><td>19 · 16 · 16 pass</td><td>36 · 76 (+2 failing) · 36 pass</td></tr>
+<tr><td>Finished</td><td>3/3</td><td class="n">1/3 (2 hit the 570K cap mid-plan)</td></tr>
+<tr><td>Tokens</td><td>96K · 92K · 118K</td><td class="n">421K · 571K · 588K (5.2× on average)</td></tr></table>
+<h2>Verdict</h2>
+<p><span class="v">LEGIT*</span> The process is real: it asks first and does red/green TDD, every time. Catches: on this job the finished code was no better (10/10 hidden tests either way), it cost ~5× the tokens, and 2 of 3 runs weren't done at 570K tokens. Not tested: "works autonomously for a couple hours" (subagents not emulated). Full write-up: <a href="RESULTS.md">RESULTS.md</a>.</p>
+<p><small>brutal guy.ai · Hype Guy believes every README. Brutal Guy says "Run it."</small></p>
+</main></body></html>
