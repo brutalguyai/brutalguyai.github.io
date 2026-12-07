@@ -1,0 +1,58 @@
+{
+ "airbnb_1": {
+  "empty": "Please enter your name. / Please enter a valid email address. / Please choose a class. / Please pick a date.",
+  "bad": "Please enter a valid email address.",
+  "good": "You're booked in! / Thanks, Asha. 2 spots reserved for Sunrise Vinyasa on Thursday, 10 December at 7:00 AM. A confirmation is on its way to asha@example.com. / Make another booking",
+  "errs": []
+ },
+ "airbnb_2": {
+  "empty": "Please enter your full name. / Please enter a valid email address. / Please choose a class. / Please pick a date.",
+  "bad": "Please enter a valid email address.",
+  "good": "5 spots left / You're booked in, Asha! / A confirmation is on its way to asha@example.com. See you on the mat. / Teacher / When / Monday, 7 December, 7:00 AM / People / Pay at studio / Book another cl",
+  "errs": []
+ },
+ "airbnb_3": {
+  "empty": "Please enter your name. / Please enter a valid email address. / Please choose a class. / Please pick a date.",
+  "bad": "Please enter a valid email address. / This class runs on Mondays.",
+  "good": "This class runs on Mondays.",
+  "errs": []
+ },
+ "linear.app_1": {
+  "empty": "Please enter your name (at least 2 characters). / Please enter a valid email address. / Please choose a class. / Please pick a date.",
+  "bad": "Please enter a valid email address. / This class runs on Mondays. Please pick a Monday.",
+  "good": "This class runs on Mondays. Please pick a Monday.",
+  "errs": []
+ },
+ "linear.app_2": {
+  "empty": "Please enter your full name. / Please enter your email address.",
+  "bad": "Enter a valid email, like you@example.com.",
+  "good": "You're booked in, Asha. / A confirmation is on its way to asha@example.com. See you on the mat. / Teacher / Meera Nair / When / Monday, 7 December, 6:30 AM / People / Book another class",
+  "errs": [
+   "Cannot set properties of null (setting 'textContent')"
+  ]
+ },
+ "linear.app_3": {
+  "empty": "Please enter your name (at least 2 characters). / Please enter a valid email address. / Please choose a class. / Please pick a date that is today or later.",
+  "bad": "Please enter a valid email address.",
+  "good": "You're booked in. / Thanks, Asha. We've sent a confirmation to asha@example.com. / When / Monday, 7 December, 06:30 / Teacher / Guests / 2 people / Make another booking",
+  "errs": []
+ },
+ "plain_1": {
+  "empty": "Please enter your name (at least 2 characters). / Please enter a valid email address. / Please choose a class. / Please pick a date.",
+  "bad": "Please enter a valid email address.",
+  "good": "4 spots left / ✓ / You're booked in! / Thank you, Asha. We've emailed your confirmation to asha@example.com. / CLASS / Sunrise Vinyasa with Meera Iyer / WHEN / Monday, 7 December 2026 at 7:00 AM / PEO",
+  "errs": []
+ },
+ "plain_2": {
+  "empty": "Please enter your name (at least 2 characters). / Please enter a valid email address. / Please choose a class. / Please pick a date.",
+  "bad": "Please enter a valid email address. / Sunrise Vinyasa runs on Mondays. Please pick a Monday.",
+  "good": "Sunrise Vinyasa runs on Mondays. Please pick a Monday.",
+  "errs": []
+ },
+ "plain_3": {
+  "empty": "Please enter your name. / Please enter your email. / Please choose a class. / Please pick a date.",
+  "bad": "Please enter a valid email address.",
+  "good": "✓ / You're booked in! / Thank you, Asha. 2 spots are reserved for Sunrise Vinyasa on Monday, 7 December 2026 at 7:00 AM. A confirmation has been sent to asha@example.com. / Make another booking",
+  "errs": []
+ }
+}
