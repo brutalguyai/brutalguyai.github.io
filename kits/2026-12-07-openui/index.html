@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Brutal Test Kit: OpenUI vs JSON, timed</title>
+<style>body{font-family:Inter,system-ui,sans-serif;background:#b4c6d6;color:#1b2733;margin:0;padding:24px}main{max-width:760px;margin:auto;background:#f3f3f4;border-radius:20px;padding:28px}h1{font-size:28px}h2{margin-top:28px}code{background:#1b2733;color:#f3f3f4;border-radius:10px;padding:2px 6px}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid #c9d3dc;padding:6px;text-align:left}.v{display:inline-block;border:4px solid #c2272d;color:#c2272d;font-weight:800;padding:6px 14px;border-radius:10px;transform:rotate(-3deg)}small{color:#55626e}.n{color:#c2272d;font-weight:700}.y{color:#2e8b57;font-weight:700}</style></head><body><main>
+<h1>Brutal Test Kit: thesysdev/openui, "up to 67% fewer tokens than JSON"</h1>
+<p><span class="v">HALF-TRUE</span> <small>Claude Sonnet 5.5 via the API, 42 answers + token counts with Claude's own tokenizer. Tested 7 Dec 2026.</small></p>
+<h2>Their benchmark (benchmarks/README.md)</h2>
+<p>The model only ever writes OpenUI Lang; "the parsed AST is projected into the other three formats" (the JSON is converted, pretty-printed). Latency is "estimated decode latency at a fixed 60 tokens/second", not timed.</p>
+<h2>My test</h2>
+<ul><li><a href="ou_harness.py">ou_harness.py</a>: their 7 benchmark prompts, 3 runs each, written as OpenUI Lang (<a href="system-prompt.txt">their system prompt</a>) and as component JSON (<a href="system-json.txt">same component list + their examples converted by their own converter</a>). Streaming, timed.</li>
+<li><a href="answers_42.tgz">answers_42.tgz</a>: all 42 answers + timing logs. <a href="check.ts">check.ts</a> → <a href="check.json">check.json</a>: parse check with their own parser / JSON.parse. <a href="count_tokens.py">count_tokens.py</a> → <a href="tokens.json">tokens.json</a>: Claude token counts.</li></ul>
+<h2>Results</h2>
+<table><tr><th></th><th>OpenUI Lang</th><th>JSON</th></tr>
+<tr><td>Output tokens, all 21 answers (real generation)</td><td>19,175</td><td>20,774 <small>(Claude wrote it minified, 0/21 indented)</small></td></tr>
+<tr><td>Generation time, all 21 (timed)</td><td>107.7 s</td><td>108.7 s</td></tr>
+<tr><td>Answers that parse</td><td class="y">21/21, 0 errors</td><td class="n">16/21 (5 broken brackets)</td></tr>
+<tr><td>Their 7 samples, Claude tokenizer</td><td>7,783</td><td>15,170 as published (pretty) · 9,397 minified</td></tr>
+<tr><td>Claude's 21 OpenUI answers converted to JSON</td><td>19,133</td><td>41,353 pretty · 24,664 minified</td></tr></table>
+<h2>Verdict</h2>
+<p><span class="v">HALF-TRUE</span> Against padded, pretty-printed JSON the savings are real (49–54% with Claude's tokenizer). Against JSON that Claude actually writes, OpenUI used ~8% fewer tokens and took the same time. The plus nobody leads with: every OpenUI answer parsed, while 5 of 21 JSON answers were broken. Full write-up: <a href="RESULTS.md">RESULTS.md</a>.</p>
+<p><small>brutal guy.ai · Hype Guy believes every README. Brutal Guy says "Run it."</small></p>
+</main></body></html>
