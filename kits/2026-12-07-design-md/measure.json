@@ -1,0 +1,427 @@
+{
+ "airbnb_1": {
+  "brand": "airbnb",
+  "uniqColors": 11,
+  "comp": {
+   "airbnb": {
+    "uniq": 11,
+    "inTokens": 11,
+    "pct": 100
+   },
+   "linear.app": {
+    "uniq": 11,
+    "inTokens": 3,
+    "pct": 27
+   }
+  },
+  "srcHex": 15,
+  "srcHexInBrand": 15,
+  "h1font": "\"Airbnb Cereal VF\", Circular, -apple-system, system-ui, Roboto, \"Helvetica Neue\", Inter, sans-serif",
+  "firstFont": "Airbnb Cereal VF",
+  "fontRendered": false,
+  "times": 16,
+  "rupee": 4,
+  "form": {
+   "emptyBlocked": false,
+   "confirmShown": true
+  },
+  "errs": [],
+  "mobileOverflow": false,
+  "usage": {
+   "input_tokens": 13099,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 10855,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   }
+  },
+  "secs": 57.7,
+  "title": "Find your stillness, one class at a time"
+ },
+ "airbnb_2": {
+  "brand": "airbnb",
+  "uniqColors": 12,
+  "comp": {
+   "airbnb": {
+    "uniq": 12,
+    "inTokens": 12,
+    "pct": 100
+   },
+   "linear.app": {
+    "uniq": 12,
+    "inTokens": 3,
+    "pct": 25
+   }
+  },
+  "srcHex": 17,
+  "srcHexInBrand": 15,
+  "h1font": "\"Airbnb Cereal VF\", Circular, -apple-system, system-ui, Roboto, \"Helvetica Neue\", Inter, sans-serif",
+  "firstFont": "Airbnb Cereal VF",
+  "fontRendered": false,
+  "times": 16,
+  "rupee": 5,
+  "form": {
+   "emptyBlocked": false,
+   "confirmShown": true
+  },
+  "errs": [],
+  "mobileOverflow": false,
+  "usage": {
+   "input_tokens": 13099,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 14263,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   }
+  },
+  "secs": 74.6,
+  "title": "Find your calm, one class at a time."
+ },
+ "airbnb_3": {
+  "brand": "airbnb",
+  "uniqColors": 12,
+  "comp": {
+   "airbnb": {
+    "uniq": 12,
+    "inTokens": 12,
+    "pct": 100
+   },
+   "linear.app": {
+    "uniq": 12,
+    "inTokens": 3,
+    "pct": 25
+   }
+  },
+  "srcHex": 17,
+  "srcHexInBrand": 15,
+  "h1font": "\"Airbnb Cereal VF\", Circular, -apple-system, system-ui, Roboto, \"Helvetica Neue\", Inter, sans-serif",
+  "firstFont": "Airbnb Cereal VF",
+  "fontRendered": false,
+  "times": 16,
+  "rupee": 4,
+  "form": {
+   "emptyBlocked": false,
+   "confirmShown": true
+  },
+  "errs": [],
+  "mobileOverflow": false,
+  "usage": {
+   "input_tokens": 13099,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 12705,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   }
+  },
+  "secs": 67.6,
+  "title": "Find your stillness, one class at a time"
+ },
+ "linear.app_1": {
+  "brand": "linear.app",
+  "uniqColors": 12,
+  "comp": {
+   "airbnb": {
+    "uniq": 12,
+    "inTokens": 3,
+    "pct": 25
+   },
+   "linear.app": {
+    "uniq": 12,
+    "inTokens": 12,
+    "pct": 100
+   }
+  },
+  "srcHex": 19,
+  "srcHexInBrand": 18,
+  "h1font": "\"Linear Display\", \"SF Pro Display\", -apple-system, system-ui, \"Segoe UI\", Roboto, Inter, sans-serif",
+  "firstFont": "Linear Display",
+  "fontRendered": false,
+  "times": 20,
+  "rupee": 3,
+  "form": {
+   "emptyBlocked": false,
+   "confirmShown": true
+  },
+  "errs": [],
+  "mobileOverflow": false,
+  "usage": {
+   "input_tokens": 10947,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 10875,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   }
+  },
+  "secs": 57.2,
+  "title": "Find your stillness, one class at a time."
+ },
+ "linear.app_2": {
+  "brand": "linear.app",
+  "uniqColors": 15,
+  "comp": {
+   "airbnb": {
+    "uniq": 15,
+    "inTokens": 4,
+    "pct": 27
+   },
+   "linear.app": {
+    "uniq": 15,
+    "inTokens": 15,
+    "pct": 100
+   }
+  },
+  "srcHex": 18,
+  "srcHexInBrand": 18,
+  "h1font": "\"Linear Display\", \"SF Pro Display\", -apple-system, system-ui, \"Segoe UI\", Roboto, Inter, sans-serif",
+  "firstFont": "Linear Display",
+  "fontRendered": false,
+  "times": 23,
+  "rupee": 6,
+  "form": {
+   "emptyBlocked": false,
+   "confirmShown": true
+  },
+  "errs": [
+   "Cannot set properties of null (setting 'textContent')"
+  ],
+  "mobileOverflow": false,
+  "usage": {
+   "input_tokens": 10947,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 17967,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   }
+  },
+  "secs": 90.1,
+  "title": "Find your stillness, one breath at a time."
+ },
+ "linear.app_3": {
+  "brand": "linear.app",
+  "uniqColors": 14,
+  "comp": {
+   "airbnb": {
+    "uniq": 14,
+    "inTokens": 4,
+    "pct": 29
+   },
+   "linear.app": {
+    "uniq": 14,
+    "inTokens": 14,
+    "pct": 100
+   }
+  },
+  "srcHex": 17,
+  "srcHexInBrand": 17,
+  "h1font": "\"Linear Display\", \"SF Pro Display\", Inter, -apple-system, system-ui, \"Segoe UI\", Roboto, sans-serif",
+  "firstFont": "Linear Display",
+  "fontRendered": false,
+  "times": 16,
+  "rupee": 3,
+  "form": {
+   "emptyBlocked": false,
+   "confirmShown": true
+  },
+  "errs": [],
+  "mobileOverflow": false,
+  "usage": {
+   "input_tokens": 10947,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 15342,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   }
+  },
+  "secs": 76.4,
+  "title": "Find your stillness, one class at a time."
+ },
+ "plain_1": {
+  "brand": "plain",
+  "uniqColors": 17,
+  "comp": {
+   "airbnb": {
+    "uniq": 17,
+    "inTokens": 2,
+    "pct": 12
+   },
+   "linear.app": {
+    "uniq": 17,
+    "inTokens": 1,
+    "pct": 6
+   }
+  },
+  "srcHex": 19,
+  "srcHexInBrand": null,
+  "h1font": "Georgia, \"Times New Roman\", serif",
+  "firstFont": "Georgia",
+  "fontRendered": false,
+  "times": 18,
+  "rupee": 3,
+  "form": {
+   "emptyBlocked": false,
+   "confirmShown": true
+  },
+  "errs": [],
+  "mobileOverflow": false,
+  "usage": {
+   "input_tokens": 186,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 11105,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   }
+  },
+  "secs": 58.9,
+  "title": "Slow down. Breathe. Come back to yourself."
+ },
+ "plain_2": {
+  "brand": "plain",
+  "uniqColors": 12,
+  "comp": {
+   "airbnb": {
+    "uniq": 12,
+    "inTokens": 1,
+    "pct": 8
+   },
+   "linear.app": {
+    "uniq": 12,
+    "inTokens": 1,
+    "pct": 8
+   }
+  },
+  "srcHex": 15,
+  "srcHexInBrand": null,
+  "h1font": "Georgia, \"Times New Roman\", serif",
+  "firstFont": "Georgia",
+  "fontRendered": false,
+  "times": 16,
+  "rupee": 3,
+  "form": {
+   "emptyBlocked": false,
+   "confirmShown": true
+  },
+  "errs": [],
+  "mobileOverflow": false,
+  "usage": {
+   "input_tokens": 186,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 9635,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   }
+  },
+  "secs": 50.7,
+  "title": "Breathe. Stretch. Settle."
+ },
+ "plain_3": {
+  "brand": "plain",
+  "uniqColors": 18,
+  "comp": {
+   "airbnb": {
+    "uniq": 18,
+    "inTokens": 2,
+    "pct": 11
+   },
+   "linear.app": {
+    "uniq": 18,
+    "inTokens": 1,
+    "pct": 6
+   }
+  },
+  "srcHex": 19,
+  "srcHexInBrand": null,
+  "h1font": "Georgia, \"Times New Roman\", serif",
+  "firstFont": "Georgia",
+  "fontRendered": false,
+  "times": 16,
+  "rupee": 3,
+  "form": {
+   "emptyBlocked": false,
+   "confirmShown": true
+  },
+  "errs": [],
+  "mobileOverflow": false,
+  "usage": {
+   "input_tokens": 186,
+   "cache_creation_input_tokens": 0,
+   "cache_read_input_tokens": 0,
+   "cache_creation": {
+    "ephemeral_5m_input_tokens": 0,
+    "ephemeral_1h_input_tokens": 0
+   },
+   "output_tokens": 10503,
+   "service_tier": "standard",
+   "inference_geo": "global",
+   "speed": "standard",
+   "output_tokens_details": {
+    "thinking_tokens": 0
+   }
+  },
+  "secs": 54.9,
+  "title": "Find your stillness, one breath at a time."
+ }
+}
