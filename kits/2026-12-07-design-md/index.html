@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Brutal Test Kit: awesome-design-md, with vs without</title>
+<style>body{font-family:Inter,system-ui,sans-serif;background:#b4c6d6;color:#1b2733;margin:0;padding:24px}main{max-width:760px;margin:auto;background:#f3f3f4;border-radius:20px;padding:28px}h1{font-size:28px}h2{margin-top:28px}code{background:#1b2733;color:#f3f3f4;border-radius:10px;padding:2px 6px}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid #c9d3dc;padding:6px;text-align:left}.v{display:inline-block;border:4px solid #2e8b57;color:#2e8b57;font-weight:800;padding:6px 14px;border-radius:10px;transform:rotate(-3deg)}small{color:#55626e}.n{color:#c2272d;font-weight:700}.y{color:#2e8b57;font-weight:700}img{max-width:100%;border-radius:12px}</style></head><body><main>
+<h1>Brutal Test Kit: VoltAgent/awesome-design-md, with vs without</h1>
+<p><span class="v">LEGIT*</span> <small>Repo commit 7bbe41f (6 Dec 2026), Claude Sonnet 5.5 via the API. Tested 7 Dec 2026.</small></p>
+<h2>The test</h2>
+<p>Same task 9 times: a booking page for a small yoga studio ("Stillwater Yoga": 8-class schedule with spots left, booking form with validation, 3 plans in ₹, FAQ), one self-contained <code>index.html</code>. 3 runs with no file, 3 with <code>design-md/airbnb/DESIGN.md</code>, 3 with <code>design-md/linear.app/DESIGN.md</code>, plus the README's line "build me a page that looks like this". The file is given to the model as a project file (an emulation of an agent reading it; Claude Code, Cursor and Stitch themselves were not tested).</p>
+<ul><li><a href="dm_harness.py">dm_harness.py</a>: the exact prompt and settings.</li>
+<li><a href="pages_and_logs.tgz">pages_and_logs.tgz</a>: all 9 generated pages + token logs.</li>
+<li><a href="measure.js">measure.js</a> → <a href="measure.json">measure.json</a> (every colour actually on screen, fonts, phone width), <a href="val.js">val.js</a> → <a href="validate.json">validate.json</a> (form validation), <a href="ok.js">ok.js</a> → <a href="confirm.json">confirm.json</a> (a real booking).</li></ul>
+<h2>Results</h2>
+<table><tr><th></th><th>no file (3)</th><th>Airbnb file (3)</th><th>Linear file (3)</th></tr>
+<tr><td>On-screen colours that come from the brand file</td><td>8–12%</td><td class="y">100% · 100% · 100%</td><td class="y">100% · 100% · 100%</td></tr>
+<tr><td>Font asked for first</td><td>Georgia</td><td>Airbnb Cereal VF</td><td>Linear Display</td></tr>
+<tr><td>Pages that load any font file</td><td>0/3</td><td class="n">0/3</td><td class="n">0/3</td></tr>
+<tr><td>Bad email rejected</td><td>3/3</td><td>3/3</td><td>3/3</td></tr>
+<tr><td>Booking confirmed</td><td>3/3</td><td>3/3</td><td>3/3</td></tr>
+<tr><td>JS errors</td><td>0</td><td>0</td><td>1 run (booking still worked)</td></tr>
+<tr><td>Tokens per page (avg)</td><td>10,600</td><td class="n">25,707</td><td class="n">25,675</td></tr></table>
+<p><img src="cmp1.png" alt="the top of one page from each group: no file, Airbnb file, Linear file"></p>
+<p>Colour match allows a tiny rounding tolerance (RGB distance ≤ 6). Both DESIGN.md files say the brand font isn't available to you (Airbnb: "Airbnb Cereal VF and Circular are unavailable, Inter is the closest open-source substitute"; Linear: "isn't publicly distributed"), but none of the pages loads Inter or any other font file, so what you see is your computer's own font.</p>
+<h2>Verdict</h2>
+<p><span class="v">LEGIT*</span> The colours come through exactly, 6 of 6. Catches: the brand font never shows, each page costs ~2.4× the tokens, the booking logic was just as good without the file, and the look you get is another company's brand. Full write-up: <a href="RESULTS.md">RESULTS.md</a>.</p>
+<p><small>brutal guy.ai · Hype Guy believes every README. Brutal Guy says "Run it."</small></p>
+</main></body></html>
