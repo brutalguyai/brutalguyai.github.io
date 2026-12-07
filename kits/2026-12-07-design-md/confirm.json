@@ -1,0 +1,38 @@
+{
+ "airbnb_1": {
+  "date": "2026-12-07",
+  "msg": "You're booked in!"
+ },
+ "airbnb_2": {
+  "date": "2026-12-07",
+  "msg": "You're booked in, Asha!"
+ },
+ "airbnb_3": {
+  "date": "2026-12-07",
+  "msg": "You're booked in!"
+ },
+ "linear.app_1": {
+  "date": "2026-12-07",
+  "msg": "You're booked, Asha!"
+ },
+ "linear.app_2": {
+  "date": "2026-12-07",
+  "msg": "You're booked in, Asha."
+ },
+ "linear.app_3": {
+  "date": "2026-12-07",
+  "msg": "You're booked in."
+ },
+ "plain_1": {
+  "date": "2026-12-07",
+  "msg": "You're booked in!"
+ },
+ "plain_2": {
+  "date": "2026-12-07",
+  "msg": "You're booked in!"
+ },
+ "plain_3": {
+  "date": "2026-12-07",
+  "msg": "You're booked in!"
+ }
+}
