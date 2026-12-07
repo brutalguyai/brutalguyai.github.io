@@ -1,0 +1,10 @@
+Let's build an expense splitter for my flat in Bengaluru (4 flatmates: Asha, Ben, Chitra, Dev). I want a Python module `splitter.py` plus a small CLI (`python cli.py ...`) that saves to a JSON file.
+
+The module must expose exactly these functions (another script of mine will import them):
+- `add_expense(data, payer, amount, participants, shares=None)` -> returns the updated data. `amount` is in rupees (may have paise, e.g. 999.50). `participants` is a list of names. If `shares` is given it is a dict name -> weight (e.g. rent split by room size); otherwise split equally.
+- `balances(data)` -> dict name -> net balance in rupees, rounded to 2 decimals (positive = is owed money, negative = owes). Balances must always sum to exactly 0.00.
+- `settle(data)` -> list of (from_name, to_name, amount) transfers that clear all balances, using as few transfers as possible.
+- `new_data()` -> an empty data object.
+
+Rounding: work in paise; when an amount doesn't split evenly, the leftover paise go to the participants in alphabetical order, one paisa each.
+The CLI should let us add an expense, show balances and show the settle-up plan.
